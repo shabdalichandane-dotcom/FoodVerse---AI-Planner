@@ -1,0 +1,365 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8ef;
+  color: #263b2d;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+.navbar {
+  background: #174c35;
+  color: white;
+  padding: 20px 12px;
+  text-align: center;
+}
+
+.navbar h2 {
+  font-size: 27px;
+}
+
+.navbar span {
+  color: #b6e39a;
+}
+
+.navbar p {
+  color: #dcebdc;
+  font-size: 13px;
+}
+
+.navbar nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(135deg, #dcefd6, #f5f3dc);
+  padding: 65px 22px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  color: #174c35;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 15px;
+  color: #536457;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #246b46;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* EXPLORE */
+
+#explore {
+  padding: 35px 18px;
+  text-align: center;
+}
+
+#explore h2,
+.gallery h2 {
+  color: #174c35;
+  margin-bottom: 8px;
+  font-size: 26px;
+}
+
+.section-subtitle {
+  color: #657367;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  margin: 15px 0;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  text-align: left;
+}
+
+.card h3 {
+  color: #246b46;
+  margin-bottom: 7px;
+}
+
+.card p {
+  color: #657367;
+  font-size: 14px;
+}
+
+/* GALLERY */
+
+.gallery {
+  padding: 30px 18px;
+  text-align: center;
+}
+
+.gallery > p {
+  color: #657367;
+  margin-bottom: 20px;
+}
+
+#foodSearch {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #b7cbb5;
+  border-radius: 25px;
+  background: white;
+  margin-bottom: 20px;
+  font-size: 14px;
+  outline: none;
+}
+
+#foodSearch:focus {
+  border-color: #246b46;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.food-item {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  padding-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+.food-item img {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+}
+
+.food-item h3 {
+  color: #246b46;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.food-item p {
+  font-size: 12px;
+  color: #657367;
+}
+
+/* ANALYZER */
+
+.analyzer {
+  margin: 20px 15px;
+  padding: 25px 18px;
+  background: #e5f0df;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.analyzer h2,
+.nutrition h2,
+.bmi-section h2 {
+  color: #174c35;
+  margin-bottom: 8px;
+}
+
+.analyzer p,
+.nutrition > p,
+.bmi-section > p {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #b7cbb5;
+  border-radius: 10px;
+  background: white;
+  font-size: 14px;
+}
+
+button {
+  background: #246b46;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  margin-top: 12px;
+  width: 100%;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #174c35;
+}
+
+#preview img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+#result {
+  margin-top: 18px;
+  text-align: left;
+}
+
+#result h3 {
+  color: #174c35;
+  margin-bottom: 8px;
+}
+
+#result p {
+  margin: 5px 0;
+}
+
+/* NUTRITION */
+
+.nutrition {
+  margin: 20px 15px;
+  padding: 25px 18px;
+  background: white;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+#nutritionResult {
+  margin-top: 18px;
+  color: #246b46;
+  text-align: left;
+}
+
+.note {
+  color: #777;
+  font-size: 11px !important;
+  margin-top: 12px;
+}
+
+/* FOOD TIP */
+
+.food-tip {
+  margin: 20px 15px;
+  padding: 25px 18px;
+  background: #dcefd6;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.food-tip h2 {
+  color: #174c35;
+  margin-bottom: 12px;
+}
+
+.food-tip p {
+  color: #536457;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+/* BMI */
+
+.bmi-section {
+  margin: 20px 15px;
+  padding: 25px 18px;
+  background: white;
+  border-radius: 18px;
+  text-align: center;
+}
+
+#bmiResult {
+  margin-top: 15px;
+  color: #246b46;
+}
+
+/* ABOUT */
+
+.about {
+  margin: 20px 15px;
+  padding: 25px 18px;
+  background: #e5f0df;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.about h2,
+.about h3 {
+  color: #174c35;
+  margin-bottom: 10px;
+}
+
+.about p {
+  color: #536457;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #174c35;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  margin-top: 30px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #dcebdc;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 360px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .food-grid {
+    gap: 10px;
+  }
+
+  .navbar nav {
+    gap: 10px;
+  }
+}

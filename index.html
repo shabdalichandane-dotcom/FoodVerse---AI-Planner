@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodVerse AI - Discover food, nutrition and recipes.">
+  <title>FoodVerse AI | Smart Food Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar" id="home">
+  <h2>🍃 FoodVerse <span>AI</span></h2>
+  <p>Your Smart Food Companion</p>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#explore">Explore</a>
+    <a href="#analyze">Analyzer</a>
+    <a href="#nutrition">Nutrition</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>Discover Food.<br>Eat Smarter!</h1>
+  <p>
+    Explore delicious food, understand nutrition
+    and discover recipes with FoodVerse AI.
+  </p>
+  <a href="#explore" class="btn">Explore Now →</a>
+</section>
+
+<!-- FOOD DISCOVERY -->
+<section id="explore">
+  <h2>🍽️ Explore FoodVerse</h2>
+  <p class="section-subtitle">Discover the world of food.</p>
+
+  <div class="card">
+    <h3>🥗 Food Discovery</h3>
+    <p>Explore different foods and ingredients.</p>
+  </div>
+
+  <div class="card">
+    <h3>📊 Nutrition Analysis</h3>
+    <p>Learn about food calories and nutrients.</p>
+  </div>
+
+  <div class="card">
+    <h3>👨‍🍳 Recipe Ideas</h3>
+    <p>Find interesting and delicious recipes.</p>
+  </div>
+
+  <div class="card">
+    <h3>🤖 Food Image Scanner</h3>
+    <p>Upload a food image and preview it.</p>
+  </div>
+</section>
+
+<!-- FOOD GALLERY -->
+<section class="gallery">
+  <h2>🍓 Popular Food Choices</h2>
+  <p>Explore delicious food options.</p>
+
+  <input
+    type="text"
+    id="foodSearch"
+    placeholder="🔍 Search Apple, Banana, Pizza..."
+    oninput="searchFood()"
+  >
+
+  <div class="food-grid">
+
+    <div class="food-item">
+      <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400" alt="Apple">
+      <h3>Fresh Apple</h3>
+      <p>Fresh and nutritious</p>
+    </div>
+
+    <div class="food-item">
+      <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400" alt="Banana">
+      <h3>Banana</h3>
+      <p>Energy-rich fruit</p>
+    </div>
+
+    <div class="food-item">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Salad">
+      <h3>Fresh Salad</h3>
+      <p>Colorful and delicious</p>
+    </div>
+
+    <div class="food-item">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza">
+      <h3>Pizza</h3>
+      <p>A tasty meal choice</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOD ANALYZER -->
+<section class="analyzer" id="analyze">
+  <h2>🤖 Food Analyzer</h2>
+  <p>Enter a food name or upload an image.</p>
+
+  <input
+    type="text"
+    id="foodName"
+    placeholder="Enter food name..."
+  >
+
+  <input
+    type="file"
+    id="foodImage"
+    accept="image/*"
+  >
+
+  <div id="preview"></div>
+
+  <button onclick="analyzeFood()">Analyze Food</button>
+  <button onclick="suggestRecipe()">Suggest Recipe</button>
+
+  <div id="result"></div>
+</section>
+
+<!-- NUTRITION CALCULATOR -->
+<section class="nutrition" id="nutrition">
+  <h2>📊 Nutrition Calculator</h2>
+  <p>Check estimated nutrition information.</p>
+
+  <select id="nutritionFood">
+    <option value="">Choose a food</option>
+    <option value="apple">Apple</option>
+    <option value="banana">Banana</option>
+    <option value="rice">Rice</option>
+    <option value="egg">Egg</option>
+    <option value="pizza">Pizza</option>
+    <option value="salad">Salad</option>
+  </select>
+
+  <button onclick="calculateNutrition()">
+    Check Nutrition
+  </button>
+
+  <div id="nutritionResult"></div>
+  <p class="note">*Approximate values per typical serving.</p>
+</section>
+
+<!-- DAILY FOOD TIP -->
+<section class="food-tip">
+  <h2>🌿 Daily Food Tip</h2>
+
+  <p id="dailyTip">
+    Eating different fruits and vegetables
+    helps provide different nutrients.
+  </p>
+
+  <button onclick="newTip()">Next Food Tip</button>
+</section>
+
+<!-- BMI CALCULATOR -->
+<section class="bmi-section">
+  <h2>📏 BMI Calculator</h2>
+  <p>Calculate Body Mass Index.</p>
+
+  <input type="number" id="height" placeholder="Height in cm">
+  <input type="number" id="weight" placeholder="Weight in kg">
+
+  <button onclick="calculateBMI()">Calculate BMI</button>
+
+  <div id="bmiResult"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2>About FoodVerse AI</h2>
+
+  <p>
+    FoodVerse AI is a smart food discovery platform
+    designed to explore food, learn nutrition,
+    discover recipes and make informed food choices.
+  </p>
+
+  <h3>Our Mission</h3>
+
+  <p>
+    Making food knowledge simple, accessible and interesting.
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h3>🍃 FoodVerse AI</h3>
+  <p>Discover • Analyze • Eat Smarter</p>
+  <p>Made with ❤️</p>
+  <p>© 2026 FoodVerse AI. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
